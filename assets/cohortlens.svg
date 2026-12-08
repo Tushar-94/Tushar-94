@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="240" viewBox="0 0 480 240" role="img" aria-labelledby="title desc">
+  <title id="title">Clinical cohort discovery</title>
+  <desc id="desc">Clinical records and medical imaging feed patient eligibility filtering, producing a cohort with source evidence. Conceptual workflow without patient data or clinical results.</desc>
+  <rect width="480" height="240" rx="10" fill="#f6f5f1"/>
+  <rect x="10" y="10" width="460" height="220" rx="8" fill="none" stroke="#d7dbd5"/>
+  <text x="34" y="44" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#547465">01 / CLINICAL COHORT DISCOVERY</text>
+  <g fill="none" stroke="#547465" stroke-width="2">
+    <path d="M159 100 H181 V164 H159 M181 132 H207 M297 132 H331"/>
+    <path d="m201 128 6 4 -6 4 m124 -8 6 4 -6 4"/>
+  </g>
+  <g font-family="Arial,sans-serif" fill="#547465">
+    <rect x="34" y="76" width="125" height="48" rx="7" fill="#e9eeea" stroke="#9aaba2"/>
+    <path d="M47 89 h18 m-18 7 h18 m-18 7 h12" fill="none" stroke="#547465" stroke-width="2"/>
+    <text x="77" y="104" font-size="11">RECORDS</text>
+    <rect x="34" y="140" width="125" height="48" rx="7" fill="#e9eeea" stroke="#9aaba2"/>
+    <rect x="46" y="152" width="21" height="23" rx="3" fill="none" stroke="#547465"/>
+    <ellipse cx="56.5" cy="163.5" rx="6" ry="8" fill="none" stroke="#547465"/>
+    <text x="77" y="168" font-size="11">IMAGING</text>
+    <rect x="207" y="96" width="90" height="72" rx="7" fill="#e9eeea" stroke="#9aaba2"/>
+    <path d="M235 111 h34 l-13 13 v10 l-8 4 v-14z" fill="none" stroke="#547465" stroke-width="1.5" stroke-linejoin="round"/>
+    <text x="252" y="155" text-anchor="middle" font-size="11">FILTER</text>
+    <rect x="331" y="96" width="115" height="72" rx="7" fill="#e9eeea" stroke="#9aaba2"/>
+    <text x="388.5" y="119" text-anchor="middle" font-size="11">COHORT</text>
+    <path d="M347 132 h83 m-83 9 h83 m-83 9 h60" fill="none" stroke="#9aaba2" stroke-width="2"/>
+  </g>
+  <text x="35" y="208" font-family="Arial,sans-serif" font-size="12" fill="#69736f">CLINICAL SOURCES → ELIGIBILITY → EVIDENCE</text>
+</svg>

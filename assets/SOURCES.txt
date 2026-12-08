@@ -1,0 +1,69 @@
+Profile update sources (checked 8 December 2026)
+
+ILLUSTRATIONS
+
+cohortlens.svg is an original, hand-authored schematic. It follows the existing
+480 x 240 SVGs: identical background, border, corner radii, Arial typography,
+and muted green palette. Its source, filtering, and cohort blocks are conceptual;
+no patient statistics, clinical results, or example patient records are shown.
+The opaque neutral panel keeps the same contrast in light and dark modes.
+
+EVENT BRANDING
+
+schubki-official.png
+  Source: https://schubki.com/apple-touch-icon.png
+  Official site: https://schubki.com/
+  Event: https://schubki.com/hackathons/national-ai-hackathon-2026
+  Downloaded unchanged; no generated or reconstructed logo. The official web
+  manifest at https://schubki.com/site.webmanifest identifies this site's brand
+  as SchubKI. The icon is linked to the official event, with descriptive alt text.
+  SchubKI retains ownership; no open licence or transfer of rights is asserted.
+
+medtech-stimulate.svg
+  Portfolio: https://tusharrao.dev/
+  Original icon: https://tusharrao.dev/hackathons/stimulate.png
+  Official event: https://www.stimulate.ovgu.de/Hackathon.html
+  The portfolio identifies this as the Research Campus STIMULATE organizer
+  logo for MedTech & More 2026. Reused at the user's explicit request to use
+  the same icon as their portfolio. The original PNG is embedded unchanged
+  in a square SVG with a neutral background, preserving its proportions and
+  keeping its black lettering readable in both GitHub themes. No logo was
+  generated or reconstructed; ownership remains with the original owner.
+  Both hackathon icons appear inline beside their event names.
+
+PROJECT LINKS AND TOOLKIT EVIDENCE
+
+https://tusharrao.dev/projects
+  Links to the exact CohortLens route below.
+
+https://tusharrao.dev/projects/clinical-cohort-ai-agent
+https://github.com/Tushar-94/clinical-cohort-ai-agent/blob/main/README.md
+  Clinical reports, structured laboratory data, cohort discovery, medical
+  imaging, DICOM/DICOMweb, Python, and FastAPI. The project documentation also
+  records 2nd place at MedTech & More 2026.
+
+https://tusharrao.dev/projects/industrial-knowledge-copilot
+https://github.com/Tushar-94/industrial-knowledge-copilot/blob/main/README.md
+  RAG architecture, hybrid search, and retrieval evaluation. The current
+  portfolio's local V2 architecture explicitly uses Qdrant dense retrieval;
+  the repository README still lists persistence with Qdrant as "Next".
+  The toolkit follows the current portfolio case study for Qdrant. FastAPI,
+  generation, and Docker are target integrations for this project; FastAPI
+  and Docker are supported by CohortLens and LogIQ respectively.
+
+https://tusharrao.dev/projects/logiq-ai-agent
+https://github.com/Tushar-94/logiq-ai-agent-hackathon/blob/main/README.md
+  Python, SQL, tool calling, agentic investigations, and Docker Compose.
+
+https://tusharrao.dev/projects/industrial-vision-anomaly-detection
+  DINOv2, PyTorch, OpenCV, model evaluation, and threshold calibration.
+  This broader portfolio project remains evidence for the vision toolkit,
+  although it is no longer displayed in Selected work.
+
+https://tusharrao.dev/projects/industrial-defect-detection-segmentation
+  YOLOv8, PyTorch, OpenCV, and model evaluation.
+
+Kubernetes, MLflow, Scikit-learn, and XGBoost were omitted because the checked
+project documentation did not establish their implementation. "Retrieval
+evaluation" describes the implemented benchmarks more precisely than the
+suggested "LLM evaluation".
