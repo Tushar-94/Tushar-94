@@ -17,7 +17,7 @@
 <h3>Clinical Cohort AI Agent (CohortLens)</h3>
 <a href="https://tusharrao.dev/projects/clinical-cohort-ai-agent"><img src="./assets/cohortlens.svg" alt="Clinical records and medical imaging flow through patient eligibility filtering into an evidence-grounded cohort" width="100%"></a>
 <p><sub>CLINICAL AI · AGENTIC RETRIEVAL · HEALTHCARE DATA</sub></p>
-<p>Privacy-aware clinical AI agent for patient cohort discovery across structured clinical records and medical imaging, combining intelligent retrieval, cohort exploration, and evidence-grounded analysis.</p>
+<p>Privacy-aware cohort discovery across clinical records and medical imaging, with traceable evidence.</p>
 <a href="https://tusharrao.dev/projects/clinical-cohort-ai-agent">Explore project ↗</a>
 </td>
 <td width="50%" valign="top">
@@ -55,17 +55,16 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://schubki.com/hackathons/national-ai-hackathon-2026"><img src="./assets/schubki-official.png" alt="SchubKI organizer logo" width="40" height="40" align="absmiddle"></a> &nbsp;SchubKI National AI Hackathon</h3>
-<p><sub>NATIONAL AI HACKATHON · 2026</sub></p>
-<p>Developed an agentic log investigation system using specialized tools to analyze operational data and support evidence-based incident diagnosis.</p>
-<a href="https://tusharrao.dev/projects/logiq-ai-agent">Explore project ↗</a>
-</td>
-<td width="50%" valign="top">
 <h3><a href="https://www.stimulate.ovgu.de/Hackathon.html"><img src="./assets/medtech-stimulate.svg" alt="Research Campus STIMULATE organizer logo" width="40" height="40" align="absmiddle"></a> &nbsp;MedTech &amp; More 2026</h3>
 <p><sub><strong>2ND PLACE · 2026</strong></sub></p>
 <p>Built a privacy-aware clinical AI agent that accelerates patient cohort discovery across clinical records and medical imaging, earning second place.</p>
 <a href="https://tusharrao.dev/projects/clinical-cohort-ai-agent">Explore project ↗</a>
-<p><sub><a href="https://www.stimulate.ovgu.de/Hackathon.html">Official event ↗</a></sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://schubki.com/hackathons/national-ai-hackathon-2026"><img src="./assets/schubki-official.png" alt="SchubKI organizer logo" width="40" height="40" align="absmiddle"></a> &nbsp;SchubKI National AI Hackathon</h3>
+<p><sub>NATIONAL AI HACKATHON · 2026</sub></p>
+<p>Developed an agentic log investigation system using specialized tools to analyze operational data and support evidence-based incident diagnosis.</p>
+<a href="https://tusharrao.dev/projects/logiq-ai-agent">Explore project ↗</a>
 </td>
 </tr>
 </table>
